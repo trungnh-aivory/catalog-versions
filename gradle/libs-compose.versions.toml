@@ -14,6 +14,7 @@ aivory-core = "1.0.0-alpha09"
 aivory-billing = "3.0.0"
 aivory-notification = "2.2.1"
 aivory-auth = "1.1.1"
+aivory-security = "1.0.0"
 
 [libraries]
 
@@ -37,6 +38,7 @@ aivory-core = { module = "app.aivory.android:core-compose", version.ref = "aivor
 aivory-billing = { module = "app.aivory:billing", version.ref = "aivory-billing" }
 aivory-notification = { group = "app.aivory", name = "aivory-notification", version.ref = "aivory-notification" }
 aivory-auth = { group = "app.aivory", name = "aivory-auth", version.ref = "aivory-auth" }
+aivory-security = { group = "app.aivory", name = "aivory-security", version.ref = "aivory-security" }
 
 # AdMob mediation adapters are not listed: app.aivory.monet:ads ships them since 3.2.3-alpha08.
 
